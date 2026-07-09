@@ -1,0 +1,60 @@
+[
+  {
+    "sourceId": "ebay",
+    "sourceListingId": "eb-1001",
+    "url": "https://www.ebay.com/itm/eb-1001",
+    "title": "Authentic CHANEL Classic Flap Medium Black Caviar Gold Hardware",
+    "description": "100% authentic, comes with authenticity card and dust bag. Gently used, light corner wear, clean interior. Smoke-free home.",
+    "price": 2800,
+    "currency": "USD",
+    "saleFormat": "auction",
+    "endsAt": "2026-07-11T18:00:00Z",
+    "location": "New York, NY",
+    "shippingCost": 25,
+    "imageUrls": ["https://img.example/eb-1001-1.jpg", "https://img.example/eb-1001-2.jpg"],
+    "fetchedAt": "2026-07-08T09:00:00Z"
+  },
+  {
+    "sourceId": "ebay",
+    "sourceListingId": "eb-1002",
+    "url": "https://www.ebay.com/itm/eb-1002",
+    "title": "Gucci GG Marmont Small Matelasse Shoulder Bag - Like New",
+    "description": "Like new condition, full set with box and dust bag. Barely carried.",
+    "price": 1550,
+    "currency": "USD",
+    "saleFormat": "buy_now",
+    "location": "Los Angeles, CA",
+    "shippingCost": 15,
+    "imageUrls": ["https://img.example/eb-1002-1.jpg"],
+    "fetchedAt": "2026-07-08T09:00:00Z"
+  },
+  {
+    "sourceId": "ebay",
+    "sourceListingId": "eb-1003",
+    "url": "https://www.ebay.com/itm/eb-1003",
+    "title": "PRADA Tessuto Nylon Shoulder Bag Black - good used condition",
+    "description": "Good used condition, some light wear to nylon. Authentic, triangle logo plate intact.",
+    "price": 150,
+    "currency": "USD",
+    "saleFormat": "buy_now",
+    "location": "Chicago, IL",
+    "shippingCost": 12,
+    "imageUrls": ["https://img.example/eb-1003-1.jpg"],
+    "fetchedAt": "2026-07-08T09:00:00Z"
+  },
+  {
+    "sourceId": "ebay",
+    "sourceListingId": "eb-1004",
+    "url": "https://www.ebay.com/itm/eb-1004",
+    "title": "Louis Vuitton Speedy 30 Monogram - vintage, patina",
+    "description": "Vintage Speedy 30 in monogram canvas. Honey patina, some marks and light interior wear. Authentic, date code readable.",
+    "price": 180,
+    "currency": "USD",
+    "saleFormat": "auction",
+    "endsAt": "2026-07-12T20:00:00Z",
+    "location": "Austin, TX",
+    "shippingCost": 15,
+    "imageUrls": ["https://img.example/eb-1004-1.jpg"],
+    "fetchedAt": "2026-07-08T09:00:00Z"
+  }
+]

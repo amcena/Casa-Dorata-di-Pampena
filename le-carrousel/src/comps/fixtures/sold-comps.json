@@ -1,0 +1,56 @@
+[
+  { "title": "Chanel Classic Flap Medium Caviar Black GHW", "soldPrice": 7200, "condition": "excellent", "source": "ebay" },
+  { "title": "Chanel Classic Double Flap Medium Lambskin", "soldPrice": 6800, "condition": "good", "source": "ebay" },
+  { "title": "CHANEL Classic Flap Medium Black", "soldPrice": 7500, "condition": "like_new", "source": "ebay" },
+  { "title": "Chanel Timeless Classic Flap Medium", "soldPrice": 6900, "condition": "good", "source": "ebay" },
+  { "title": "Chanel Classic Flap Medium Caviar", "soldPrice": 7100, "condition": "excellent", "source": "ebay" },
+  { "title": "Chanel Classic Flap Medium", "soldPrice": 7300, "condition": "excellent", "source": "ebay" },
+
+  { "title": "Gucci GG Marmont Small Shoulder Bag", "soldPrice": 1550, "condition": "good", "source": "ebay" },
+  { "title": "Gucci Marmont Matelasse Small", "soldPrice": 1650, "condition": "excellent", "source": "ebay" },
+  { "title": "Gucci GG Marmont Small Black", "soldPrice": 1600, "condition": "good", "source": "ebay" },
+  { "title": "Gucci Marmont Small Shoulder", "soldPrice": 1500, "condition": "good", "source": "ebay" },
+  { "title": "Gucci GG Marmont Small", "soldPrice": 1575, "condition": "like_new", "source": "ebay" },
+
+  { "title": "Prada Tessuto Nylon Shoulder Bag", "soldPrice": 620, "condition": "good", "source": "ebay" },
+  { "title": "Prada Nylon Bag Black", "soldPrice": 700, "condition": "excellent", "source": "ebay" },
+  { "title": "Prada Nylon Backpack Vintage", "soldPrice": 560, "condition": "fair", "source": "ebay" },
+  { "title": "Prada Tessuto Nylon Shoulder", "soldPrice": 680, "condition": "good", "source": "ebay" },
+  { "title": "Prada Nylon Bag", "soldPrice": 750, "condition": "excellent", "source": "ebay" },
+  { "title": "Prada Nylon Shoulder Bag", "soldPrice": 640, "condition": "good", "source": "ebay" },
+
+  { "title": "Louis Vuitton Speedy 30 Monogram", "soldPrice": 850, "condition": "good", "source": "ebay" },
+  { "title": "Louis Vuitton Speedy 30 Monogram Canvas", "soldPrice": 900, "condition": "excellent", "source": "ebay" },
+  { "title": "LV Speedy 30 Vintage", "soldPrice": 780, "condition": "fair", "source": "ebay" },
+  { "title": "Louis Vuitton Speedy 30", "soldPrice": 820, "condition": "good", "source": "ebay" },
+  { "title": "Louis Vuitton Speedy 30 Mono", "soldPrice": 840, "condition": "good", "source": "ebay" },
+
+  { "title": "Louis Vuitton Neverfull MM Monogram", "soldPrice": 1350, "condition": "good", "source": "ebay" },
+  { "title": "Louis Vuitton Neverfull MM", "soldPrice": 1500, "condition": "excellent", "source": "ebay" },
+  { "title": "LV Neverfull MM Monogram Tote", "soldPrice": 1450, "condition": "good", "source": "ebay" },
+  { "title": "Louis Vuitton Neverfull MM Damier", "soldPrice": 1250, "condition": "good", "source": "ebay" },
+  { "title": "Louis Vuitton Neverfull MM Tote", "soldPrice": 1400, "condition": "excellent", "source": "ebay" },
+
+  { "title": "Hermes Kelly 28 Sellier Togo", "soldPrice": 13500, "condition": "good", "source": "ebay" },
+  { "title": "Hermes Kelly 28 Togo", "soldPrice": 14500, "condition": "excellent", "source": "ebay" },
+  { "title": "Hermes Kelly 28 Retourne", "soldPrice": 14000, "condition": "good", "source": "ebay" },
+  { "title": "Hermes Kelly 28 Sellier", "soldPrice": 15000, "condition": "excellent", "source": "ebay" },
+  { "title": "Hermes Kelly 28", "soldPrice": 13000, "condition": "good", "source": "ebay" },
+
+  { "title": "Hermes Birkin 30 Togo Gold", "soldPrice": 17000, "condition": "good", "source": "ebay" },
+  { "title": "Hermes Birkin 35 Clemence", "soldPrice": 19000, "condition": "excellent", "source": "ebay" },
+  { "title": "Hermes Birkin 30", "soldPrice": 18000, "condition": "good", "source": "ebay" },
+  { "title": "Hermes Birkin 30 Epsom", "soldPrice": 18500, "condition": "excellent", "source": "ebay" },
+
+  { "title": "Vintage Burberry Trench Coat Nova Check Women's", "soldPrice": 420, "condition": "good", "source": "ebay" },
+  { "title": "Burberry Trench Coat Nova Check", "soldPrice": 450, "condition": "excellent", "source": "ebay" },
+  { "title": "Burberry Trench Coat Women's 8", "soldPrice": 400, "condition": "good", "source": "ebay" },
+  { "title": "Burberry Trench Coat Classic", "soldPrice": 480, "condition": "excellent", "source": "ebay" },
+  { "title": "Vintage Burberry Trench Coat", "soldPrice": 430, "condition": "good", "source": "ebay" },
+
+  { "title": "Coach Leather Shoulder Bag Brown", "soldPrice": 110, "condition": "good", "source": "ebay" },
+  { "title": "Coach Shoulder Bag Vintage", "soldPrice": 130, "condition": "good", "source": "ebay" },
+  { "title": "Coach Leather Bag Brown", "soldPrice": 120, "condition": "good", "source": "ebay" },
+  { "title": "Coach Shoulder Bag", "soldPrice": 115, "condition": "fair", "source": "ebay" },
+  { "title": "Coach Leather Handbag", "soldPrice": 125, "condition": "good", "source": "ebay" }
+]

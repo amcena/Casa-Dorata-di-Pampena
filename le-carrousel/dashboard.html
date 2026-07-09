@@ -1,0 +1,242 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Le Carrousel · Ledger</title>
+    <style>
+      :root {
+        --bg: #faf7f2;
+        --panel: #ffffff;
+        --ink: #1c1a17;
+        --muted: #6d675e;
+        --line: #e7e0d5;
+        --accent: #b8873b;
+        --good: #2e7d51;
+        --warn: #b5852a;
+        --bad: #b23b3b;
+        --chip: #f0ebe1;
+        --shadow: 0 1px 2px rgba(0, 0, 0, 0.04), 0 8px 24px rgba(0, 0, 0, 0.05);
+      }
+      @media (prefers-color-scheme: dark) {
+        :root {
+          --bg: #16140f; --panel: #201d17; --ink: #f3eee4; --muted: #a89f8f;
+          --line: #322d24; --accent: #d8a94f; --good: #57b483; --warn: #d8ac5a;
+          --bad: #e0736f; --chip: #2a251d; --shadow: 0 1px 2px rgba(0,0,0,.3), 0 8px 24px rgba(0,0,0,.35);
+        }
+      }
+      :root[data-theme='dark'] {
+        --bg: #16140f; --panel: #201d17; --ink: #f3eee4; --muted: #a89f8f;
+        --line: #322d24; --accent: #d8a94f; --good: #57b483; --warn: #d8ac5a;
+        --bad: #e0736f; --chip: #2a251d; --shadow: 0 1px 2px rgba(0,0,0,.3), 0 8px 24px rgba(0,0,0,.35);
+      }
+      :root[data-theme='light'] {
+        --bg: #faf7f2; --panel: #fff; --ink: #1c1a17; --muted: #6d675e; --line: #e7e0d5;
+        --accent: #b8873b; --good: #2e7d51; --warn: #b5852a; --bad: #b23b3b; --chip: #f0ebe1;
+      }
+      * { box-sizing: border-box; }
+      body {
+        margin: 0; background: var(--bg); color: var(--ink);
+        font: 15px/1.5 ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+        -webkit-font-smoothing: antialiased;
+      }
+      .wrap { max-width: 1140px; margin: 0 auto; padding: 28px 20px 60px; }
+      header { display: flex; align-items: baseline; gap: 14px; flex-wrap: wrap; }
+      h1 { font-size: 22px; margin: 0; letter-spacing: 0.02em; }
+      h1 .car { font-weight: 400; color: var(--accent); }
+      .sub { color: var(--muted); font-size: 13px; }
+      .tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 14px; margin: 22px 0; }
+      .tile { background: var(--panel); border: 1px solid var(--line); border-radius: 14px; padding: 16px 18px; box-shadow: var(--shadow); }
+      .tile .k { color: var(--muted); font-size: 12px; text-transform: uppercase; letter-spacing: 0.06em; }
+      .tile .v { font-size: 26px; font-weight: 650; margin-top: 6px; }
+      .filters { display: flex; gap: 8px; flex-wrap: wrap; margin: 8px 0 18px; }
+      .chip { border: 1px solid var(--line); background: var(--chip); color: var(--ink); border-radius: 999px;
+        padding: 6px 13px; font-size: 13px; cursor: pointer; transition: 0.15s; }
+      .chip[aria-pressed='true'] { background: var(--accent); border-color: var(--accent); color: #1c1a17; font-weight: 600; }
+      .board { background: var(--panel); border: 1px solid var(--line); border-radius: 16px; box-shadow: var(--shadow); overflow: hidden; }
+      .scroll { overflow-x: auto; }
+      table { border-collapse: collapse; width: 100%; min-width: 860px; }
+      th, td { text-align: left; padding: 12px 14px; border-bottom: 1px solid var(--line); white-space: nowrap; }
+      th { font-size: 11px; text-transform: uppercase; letter-spacing: 0.06em; color: var(--muted); font-weight: 600; cursor: pointer; }
+      tbody tr:hover { background: rgba(184, 135, 59, 0.06); }
+      td.num { text-align: right; font-variant-numeric: tabular-nums; }
+      .score { display: inline-flex; align-items: center; justify-content: center; min-width: 34px; height: 26px;
+        border-radius: 8px; font-weight: 700; font-size: 13px; color: #fff; }
+      .item { font-weight: 600; }
+      .item small { display: block; color: var(--muted); font-weight: 400; font-size: 12px; max-width: 320px; overflow: hidden; text-overflow: ellipsis; }
+      .pill { font-size: 11px; padding: 3px 9px; border-radius: 999px; border: 1px solid var(--line); }
+      .st-candidate { color: var(--good); border-color: var(--good); }
+      .st-needs_review { color: var(--warn); border-color: var(--warn); }
+      .st-watch { color: var(--muted); }
+      .st-skip { color: var(--muted); opacity: 0.7; }
+      .flag { color: var(--bad); font-size: 12px; }
+      a.src { color: var(--accent); text-decoration: none; }
+      a.src:hover { text-decoration: underline; }
+      .empty { padding: 40px; text-align: center; color: var(--muted); }
+      .foot { color: var(--muted); font-size: 12px; margin-top: 14px; }
+      .toggle { margin-left: auto; border: 1px solid var(--line); background: var(--panel); color: var(--ink);
+        border-radius: 999px; padding: 6px 12px; font-size: 12px; cursor: pointer; }
+    </style>
+  </head>
+  <body>
+    <div class="wrap">
+      <header>
+        <h1>Le <span class="car">Carrousel</span> · Ledger</h1>
+        <span class="sub" id="meta">loading…</span>
+        <button class="toggle" id="themeBtn">◐ theme</button>
+      </header>
+
+      <div class="tiles" id="tiles"></div>
+      <div class="filters" id="filters"></div>
+
+      <div class="board">
+        <div class="scroll">
+          <table>
+            <thead>
+              <tr>
+                <th data-k="score">Score</th>
+                <th data-k="brand">Item</th>
+                <th data-k="category">Category</th>
+                <th data-k="sourceId">Source</th>
+                <th data-k="price" class="num">Now</th>
+                <th data-k="maxBid" class="num">Max bid</th>
+                <th data-k="resale" class="num">Resale</th>
+                <th data-k="margin" class="num">Margin</th>
+                <th data-k="status">Status</th>
+                <th>Link</th>
+              </tr>
+            </thead>
+            <tbody id="rows"></tbody>
+          </table>
+        </div>
+        <div class="empty" id="empty" hidden>No items match this filter.</div>
+      </div>
+      <div class="foot" id="foot"></div>
+    </div>
+
+    <script>
+      const fmt = (n) => (n < 0 ? '-' : '') + '$' + Math.abs(Math.round(n)).toLocaleString('en-US')
+      const pct = (n) => Math.round(n * 100) + '%'
+      const scoreColor = (s) => (s >= 70 ? 'var(--good)' : s >= 40 ? 'var(--warn)' : 'var(--bad)')
+
+      let DATA = []
+      let filter = 'all'
+      let sortKey = 'score'
+      let sortDir = -1
+
+      async function load() {
+        for (const url of ['./data/ledger.json', './data/ledger.seed.json']) {
+          try {
+            const r = await fetch(url, { cache: 'no-store' })
+            if (r.ok) return await r.json()
+          } catch {}
+        }
+        return []
+      }
+
+      const val = (e, k) => {
+        const r = e.recommendation
+        switch (k) {
+          case 'score': return e.score
+          case 'brand': return (e.item.brand || 'zzz') + (e.item.model || '')
+          case 'category': return e.item.category
+          case 'sourceId': return e.listing.sourceId
+          case 'price': return e.listing.price
+          case 'maxBid': return r.maxBid
+          case 'resale': return r.resaleValue
+          case 'margin': return r.marginAtCurrentPrice
+          case 'status': return e.status
+        }
+      }
+
+      function tiles() {
+        const cand = DATA.filter((e) => e.status === 'candidate')
+        const review = DATA.filter((e) => e.status === 'needs_review')
+        const potential = cand.reduce((a, e) => a + Math.max(0, e.recommendation.profitAtCurrentPrice), 0)
+        const t = [
+          ['Live candidates', cand.length],
+          ['Review queue', review.length],
+          ['Est. profit (live deals)', fmt(potential)],
+          ['Items tracked', DATA.length],
+        ]
+        document.getElementById('tiles').innerHTML = t
+          .map(([k, v]) => `<div class="tile"><div class="k">${k}</div><div class="v">${v}</div></div>`)
+          .join('')
+      }
+
+      function filters() {
+        const counts = { all: DATA.length }
+        for (const e of DATA) counts[e.status] = (counts[e.status] || 0) + 1
+        const order = ['all', 'candidate', 'needs_review', 'watch', 'skip', 'bid', 'won', 'lost']
+        document.getElementById('filters').innerHTML = order
+          .filter((s) => counts[s])
+          .map((s) => `<button class="chip" data-f="${s}" aria-pressed="${s === filter}">${s} · ${counts[s]}</button>`)
+          .join('')
+      }
+
+      function rows() {
+        const list = DATA.filter((e) => filter === 'all' || e.status === filter).sort(
+          (a, b) => (val(a, sortKey) > val(b, sortKey) ? 1 : -1) * sortDir,
+        )
+        const tbody = document.getElementById('rows')
+        document.getElementById('empty').hidden = list.length > 0
+        tbody.innerHTML = list
+          .map((e) => {
+            const r = e.recommendation
+            const flag = e.condition.counterfeitRisk
+              ? '<span class="flag">⚠ fake?</span>'
+              : e.condition.needsHumanReview
+                ? '<span class="flag">👁</span>'
+                : ''
+            return `<tr>
+              <td><span class="score" style="background:${scoreColor(e.score)}">${e.score}</span></td>
+              <td class="item">${e.item.brand || 'Unknown'} ${e.item.model || ''} ${flag}
+                <small>${e.listing.title}</small></td>
+              <td>${e.item.category}</td>
+              <td>${e.listing.sourceId}</td>
+              <td class="num">${fmt(e.listing.price)}</td>
+              <td class="num">${fmt(r.maxBid)}</td>
+              <td class="num">${fmt(r.resaleValue)}</td>
+              <td class="num">${pct(r.marginAtCurrentPrice)}</td>
+              <td><span class="pill st-${e.status}">${e.status.replace('_', ' ')}</span></td>
+              <td><a class="src" href="${e.listing.url}" target="_blank" rel="noopener">open ↗</a></td>
+            </tr>`
+          })
+          .join('')
+      }
+
+      function render() {
+        tiles(); filters(); rows()
+      }
+
+      document.getElementById('filters').addEventListener('click', (ev) => {
+        const b = ev.target.closest('[data-f]')
+        if (!b) return
+        filter = b.dataset.f
+        render()
+      })
+      document.querySelectorAll('th[data-k]').forEach((th) =>
+        th.addEventListener('click', () => {
+          const k = th.dataset.k
+          if (sortKey === k) sortDir *= -1
+          else { sortKey = k; sortDir = k === 'brand' || k === 'category' || k === 'status' ? 1 : -1 }
+          rows()
+        }),
+      )
+      document.getElementById('themeBtn').addEventListener('click', () => {
+        const cur = document.documentElement.getAttribute('data-theme')
+        const next = cur === 'dark' ? 'light' : cur === 'light' ? 'dark' : 'dark'
+        document.documentElement.setAttribute('data-theme', next)
+      })
+
+      load().then((data) => {
+        DATA = data
+        const ts = data[0]?.updatedAt ? new Date(data[0].updatedAt).toLocaleString() : '—'
+        document.getElementById('meta').textContent = `${data.length} items · last refresh ${ts}`
+        document.getElementById('foot').textContent =
+          'Ranked by opportunity score. 🔥 live deals sit at the top; 👁 items await a human condition call; ⚠ flags possible counterfeits. Run `npm run lc -- run` to refresh.'
+        render()
+      })
+    </script>
+  </body>
+</html>

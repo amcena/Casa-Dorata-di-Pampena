@@ -1,0 +1,47 @@
+[
+  {
+    "sourceId": "auction",
+    "sourceListingId": "au-2001",
+    "url": "https://www.liveauctioneers.com/item/au-2001",
+    "title": "Hermes Kelly 28 Sellier Togo - estate lot",
+    "description": "Hermes Kelly 28 from a private estate. Sold as-is, visible corner wear and light scuffing to base. No box, no papers. Hardware tarnished.",
+    "price": 5200,
+    "currency": "USD",
+    "saleFormat": "auction",
+    "endsAt": "2026-07-13T17:00:00Z",
+    "location": "Philadelphia, PA",
+    "shippingCost": 40,
+    "imageUrls": ["https://img.example/au-2001-1.jpg", "https://img.example/au-2001-2.jpg"],
+    "fetchedAt": "2026-07-08T09:00:00Z"
+  },
+  {
+    "sourceId": "auction",
+    "sourceListingId": "au-2002",
+    "url": "https://www.liveauctioneers.com/item/au-2002",
+    "title": "CHANEL Classic Double Flap Medium Lambskin - excellent",
+    "description": "Excellent condition Chanel Classic Flap, full set including box, dust bag and card. Minimal signs of use.",
+    "price": 2600,
+    "currency": "USD",
+    "saleFormat": "auction",
+    "endsAt": "2026-07-10T16:00:00Z",
+    "location": "Miami, FL",
+    "shippingCost": 30,
+    "imageUrls": ["https://img.example/au-2002-1.jpg"],
+    "fetchedAt": "2026-07-08T09:00:00Z"
+  },
+  {
+    "sourceId": "auction",
+    "sourceListingId": "au-2003",
+    "url": "https://www.hibid.com/lot/au-2003",
+    "title": "Vintage Burberry Trench Coat Nova Check Lining Women's 8",
+    "description": "Vintage Burberry trench coat, good condition, classic nova check lining. Belt included, minor wear at cuffs.",
+    "price": 55,
+    "currency": "USD",
+    "saleFormat": "auction",
+    "endsAt": "2026-07-11T22:00:00Z",
+    "location": "Columbus, OH",
+    "shippingCost": 18,
+    "imageUrls": ["https://img.example/au-2003-1.jpg"],
+    "fetchedAt": "2026-07-08T09:00:00Z"
+  }
+]

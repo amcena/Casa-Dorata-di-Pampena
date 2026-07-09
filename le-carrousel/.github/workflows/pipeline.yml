@@ -1,0 +1,53 @@
+name: Sourcing pipeline
+
+# The hands-off engine: on a schedule, poll every source, refresh the Ledger,
+# and publish it as a build artifact (and commit it back when running on main).
+# Activates once this project is a standalone repo — see README.
+#
+# Runs in fixture mode by default. To go live, set repo secrets/vars per
+# docs/GOING-LIVE.md and flip LC_MODE to "live" below.
+
+on:
+  schedule:
+    - cron: '0 */6 * * *' # every 6 hours
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: fixture or live
+        default: fixture
+
+permissions:
+  contents: write
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    env:
+      LC_MODE: ${{ github.event.inputs.mode || 'fixture' }}
+      EBAY_APP_ID: ${{ secrets.EBAY_APP_ID }}
+      EBAY_CERT_ID: ${{ secrets.EBAY_CERT_ID }}
+      AUCTION_API_KEY: ${{ secrets.AUCTION_API_KEY }}
+      ESTATE_API_KEY: ${{ secrets.ESTATE_API_KEY }}
+      MARKETPLACE_API_KEY: ${{ secrets.MARKETPLACE_API_KEY }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+      - run: npm ci
+      - name: Run sourcing pipeline
+        run: npm run lc -- run
+      - name: Publish Ledger artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: ledger
+          path: data/ledger.json
+      - name: Commit refreshed Ledger
+        if: github.ref == 'refs/heads/main'
+        run: |
+          git config user.name "lc-bot"
+          git config user.email "lc-bot@users.noreply.github.com"
+          git add -f data/ledger.json
+          git commit -m "chore: refresh ledger [skip ci]" || echo "no changes"
+          git push || echo "nothing to push"

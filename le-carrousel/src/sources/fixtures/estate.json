@@ -1,0 +1,41 @@
+[
+  {
+    "sourceId": "estate",
+    "sourceListingId": "es-3001",
+    "url": "https://www.estatesales.net/sale/es-3001",
+    "title": "Prada Nylon Backpack Black Vintage",
+    "description": "Prada nylon backpack from estate. Vintage, minor wear, structurally sound. Estate priced to move.",
+    "price": 75,
+    "currency": "USD",
+    "saleFormat": "buy_now",
+    "location": "Cleveland, OH",
+    "imageUrls": ["https://img.example/es-3001-1.jpg"],
+    "fetchedAt": "2026-07-08T09:00:00Z"
+  },
+  {
+    "sourceId": "estate",
+    "sourceListingId": "es-3002",
+    "url": "https://www.estatesales.net/sale/es-3002",
+    "title": "Louis Vuitton Neverfull MM Monogram Tote",
+    "description": "Louis Vuitton Neverfull MM in monogram. Authenticity unverified - buyer to inspect. Good condition, includes pouch.",
+    "price": 480,
+    "currency": "USD",
+    "saleFormat": "buy_now",
+    "location": "Cleveland, OH",
+    "imageUrls": ["https://img.example/es-3002-1.jpg"],
+    "fetchedAt": "2026-07-08T09:00:00Z"
+  },
+  {
+    "sourceId": "estate",
+    "sourceListingId": "es-3003",
+    "url": "https://www.estatesales.net/sale/es-3003",
+    "title": "Coach Leather Shoulder Bag Brown",
+    "description": "Coach leather shoulder bag, good vintage condition, some patina.",
+    "price": 60,
+    "currency": "USD",
+    "saleFormat": "buy_now",
+    "location": "Cleveland, OH",
+    "imageUrls": ["https://img.example/es-3003-1.jpg"],
+    "fetchedAt": "2026-07-08T09:00:00Z"
+  }
+]

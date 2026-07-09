@@ -1,0 +1,41 @@
+[
+  {
+    "sourceId": "marketplace",
+    "sourceListingId": "mk-4001",
+    "url": "https://www.facebook.com/marketplace/item/mk-4001",
+    "title": "Louis Vuitton Neverfull MM - no dust bag",
+    "description": "Selling my Louis Vuitton Neverfull MM. Purchased at the boutique but I no longer have the receipt. No dust bag. Good condition, small ink mark inside.",
+    "price": 650,
+    "currency": "USD",
+    "saleFormat": "buy_now",
+    "location": "Pittsburgh, PA",
+    "imageUrls": ["https://img.example/mk-4001-1.jpg"],
+    "fetchedAt": "2026-07-08T09:00:00Z"
+  },
+  {
+    "sourceId": "marketplace",
+    "sourceListingId": "mk-4002",
+    "url": "https://www.facebook.com/marketplace/item/mk-4002",
+    "title": "Chanel Classic Flap AAA Mirror Quality",
+    "description": "Chanel Classic Flap, AAA mirror quality, indistinguishable from authentic. Same leather, same hardware. Ships fast.",
+    "price": 1200,
+    "currency": "USD",
+    "saleFormat": "buy_now",
+    "location": "Newark, NJ",
+    "imageUrls": ["https://img.example/mk-4002-1.jpg"],
+    "fetchedAt": "2026-07-08T09:00:00Z"
+  },
+  {
+    "sourceId": "marketplace",
+    "sourceListingId": "mk-4003",
+    "url": "https://www.craigslist.org/itm/mk-4003",
+    "title": "Hermes Birkin bag replica great quality",
+    "description": "Hermes Birkin style bag, replica, great quality, looks just like the real thing. Firm on price.",
+    "price": 800,
+    "currency": "USD",
+    "saleFormat": "buy_now",
+    "location": "Queens, NY",
+    "imageUrls": ["https://img.example/mk-4003-1.jpg"],
+    "fetchedAt": "2026-07-08T09:00:00Z"
+  }
+]

@@ -1,0 +1,962 @@
+[
+  {
+    "id": "454a09c652ac4cca",
+    "listing": {
+      "sourceId": "auction",
+      "sourceListingId": "au-2002",
+      "url": "https://www.liveauctioneers.com/item/au-2002",
+      "title": "CHANEL Classic Double Flap Medium Lambskin - excellent",
+      "description": "Excellent condition Chanel Classic Flap, full set including box, dust bag and card. Minimal signs of use.",
+      "price": 2600,
+      "currency": "USD",
+      "saleFormat": "auction",
+      "endsAt": "2026-07-10T16:00:00Z",
+      "location": "Miami, FL",
+      "shippingCost": 30,
+      "imageUrls": [
+        "https://img.example/au-2002-1.jpg"
+      ],
+      "fetchedAt": "2026-07-08T09:00:00Z"
+    },
+    "item": {
+      "title": "CHANEL Classic Double Flap Medium Lambskin - excellent",
+      "brand": "Chanel",
+      "model": "Classic Flap",
+      "category": "handbag",
+      "keywords": [
+        "chanel",
+        "classic",
+        "double",
+        "flap",
+        "medium",
+        "lambskin",
+        "excellent",
+        "condition",
+        "full",
+        "set",
+        "including",
+        "box",
+        "dust",
+        "bag",
+        "and",
+        "card",
+        "minimal",
+        "signs",
+        "use"
+      ],
+      "canonicalKey": "chanel|handbag|classic-flap"
+    },
+    "condition": {
+      "grade": "excellent",
+      "confidence": 0.72,
+      "signals": [
+        "excellent",
+        "full set"
+      ],
+      "needsHumanReview": false,
+      "counterfeitRisk": false
+    },
+    "valuation": {
+      "resaleValue": 7125,
+      "low": 6950,
+      "high": 7275,
+      "confidence": 0.97,
+      "compCount": 6,
+      "method": "trimmed-mean"
+    },
+    "recommendation": {
+      "resaleValue": 7125,
+      "estNetProceeds": 6056.25,
+      "fixedCosts": 55,
+      "maxBid": 3507.5,
+      "targetMarginPct": 0.35,
+      "profitAtCurrentPrice": 3401.25,
+      "marginAtCurrentPrice": 0.48,
+      "headroom": 907.5,
+      "viable": true,
+      "liveDeal": true
+    },
+    "score": 89,
+    "status": "candidate",
+    "createdAt": "2026-07-09T01:35:49.631Z",
+    "updatedAt": "2026-07-09T01:35:49.631Z"
+  },
+  {
+    "id": "1b14d64b6be7a372",
+    "listing": {
+      "sourceId": "ebay",
+      "sourceListingId": "eb-1001",
+      "url": "https://www.ebay.com/itm/eb-1001",
+      "title": "Authentic CHANEL Classic Flap Medium Black Caviar Gold Hardware",
+      "description": "100% authentic, comes with authenticity card and dust bag. Gently used, light corner wear, clean interior. Smoke-free home.",
+      "price": 2800,
+      "currency": "USD",
+      "saleFormat": "auction",
+      "endsAt": "2026-07-11T18:00:00Z",
+      "location": "New York, NY",
+      "shippingCost": 25,
+      "imageUrls": [
+        "https://img.example/eb-1001-1.jpg",
+        "https://img.example/eb-1001-2.jpg"
+      ],
+      "fetchedAt": "2026-07-08T09:00:00Z"
+    },
+    "item": {
+      "title": "Authentic CHANEL Classic Flap Medium Black Caviar Gold Hardware",
+      "brand": "Chanel",
+      "model": "Classic Flap",
+      "category": "handbag",
+      "keywords": [
+        "authentic",
+        "chanel",
+        "classic",
+        "flap",
+        "medium",
+        "black",
+        "caviar",
+        "gold",
+        "hardware",
+        "100",
+        "comes",
+        "with",
+        "authenticity",
+        "card",
+        "and",
+        "dust",
+        "bag",
+        "gently",
+        "used",
+        "light",
+        "corner",
+        "wear",
+        "clean",
+        "interior",
+        "smoke",
+        "free",
+        "home"
+      ],
+      "canonicalKey": "chanel|handbag|classic-flap"
+    },
+    "condition": {
+      "grade": "good",
+      "confidence": 0.72,
+      "signals": [
+        "light corner wear",
+        "corner wear",
+        "authenticity card",
+        "gently used"
+      ],
+      "needsHumanReview": true,
+      "reviewReason": "high-value item (~$7125) below excellent",
+      "counterfeitRisk": false
+    },
+    "valuation": {
+      "resaleValue": 7125,
+      "low": 6950,
+      "high": 7275,
+      "confidence": 0.97,
+      "compCount": 6,
+      "method": "trimmed-mean"
+    },
+    "recommendation": {
+      "resaleValue": 6412.5,
+      "estNetProceeds": 5450.63,
+      "fixedCosts": 50,
+      "maxBid": 3156.26,
+      "targetMarginPct": 0.35,
+      "profitAtCurrentPrice": 2600.63,
+      "marginAtCurrentPrice": 0.41,
+      "headroom": 356.26,
+      "viable": true,
+      "liveDeal": true
+    },
+    "score": 81,
+    "status": "needs_review",
+    "createdAt": "2026-07-09T01:35:49.630Z",
+    "updatedAt": "2026-07-09T01:35:49.630Z"
+  },
+  {
+    "id": "4558a5c6f86f0fc5",
+    "listing": {
+      "sourceId": "auction",
+      "sourceListingId": "au-2003",
+      "url": "https://www.hibid.com/lot/au-2003",
+      "title": "Vintage Burberry Trench Coat Nova Check Lining Women's 8",
+      "description": "Vintage Burberry trench coat, good condition, classic nova check lining. Belt included, minor wear at cuffs.",
+      "price": 55,
+      "currency": "USD",
+      "saleFormat": "auction",
+      "endsAt": "2026-07-11T22:00:00Z",
+      "location": "Columbus, OH",
+      "shippingCost": 18,
+      "imageUrls": [
+        "https://img.example/au-2003-1.jpg"
+      ],
+      "fetchedAt": "2026-07-08T09:00:00Z"
+    },
+    "item": {
+      "title": "Vintage Burberry Trench Coat Nova Check Lining Women's 8",
+      "brand": "Burberry",
+      "category": "outerwear",
+      "size": "S",
+      "keywords": [
+        "vintage",
+        "burberry",
+        "trench",
+        "coat",
+        "nova",
+        "check",
+        "lining",
+        "women",
+        "good",
+        "condition",
+        "classic",
+        "belt",
+        "included",
+        "minor",
+        "wear",
+        "cuffs"
+      ],
+      "canonicalKey": "burberry|outerwear"
+    },
+    "condition": {
+      "grade": "good",
+      "confidence": 0.62,
+      "signals": [
+        "minor wear",
+        "good condition"
+      ],
+      "needsHumanReview": false,
+      "counterfeitRisk": false
+    },
+    "valuation": {
+      "resaleValue": 433.33,
+      "low": 420,
+      "high": 450,
+      "confidence": 0.78,
+      "compCount": 5,
+      "method": "trimmed-mean"
+    },
+    "recommendation": {
+      "resaleValue": 390,
+      "estNetProceeds": 331.5,
+      "fixedCosts": 43,
+      "maxBid": 152,
+      "targetMarginPct": 0.35,
+      "profitAtCurrentPrice": 233.5,
+      "marginAtCurrentPrice": 0.6,
+      "headroom": 97,
+      "viable": true,
+      "liveDeal": true
+    },
+    "score": 81,
+    "status": "candidate",
+    "createdAt": "2026-07-09T01:35:49.631Z",
+    "updatedAt": "2026-07-09T01:35:49.631Z"
+  },
+  {
+    "id": "4e7690518ecbed3f",
+    "listing": {
+      "sourceId": "estate",
+      "sourceListingId": "es-3001",
+      "url": "https://www.estatesales.net/sale/es-3001",
+      "title": "Prada Nylon Backpack Black Vintage",
+      "description": "Prada nylon backpack from estate. Vintage, minor wear, structurally sound. Estate priced to move.",
+      "price": 75,
+      "currency": "USD",
+      "saleFormat": "buy_now",
+      "location": "Cleveland, OH",
+      "imageUrls": [
+        "https://img.example/es-3001-1.jpg"
+      ],
+      "fetchedAt": "2026-07-08T09:00:00Z"
+    },
+    "item": {
+      "title": "Prada Nylon Backpack Black Vintage",
+      "brand": "Prada",
+      "model": "Nylon",
+      "category": "handbag",
+      "keywords": [
+        "prada",
+        "nylon",
+        "backpack",
+        "black",
+        "vintage",
+        "from",
+        "estate",
+        "minor",
+        "wear",
+        "structurally",
+        "sound",
+        "priced",
+        "move"
+      ],
+      "canonicalKey": "prada|handbag|nylon"
+    },
+    "condition": {
+      "grade": "good",
+      "confidence": 0.55,
+      "signals": [
+        "minor wear"
+      ],
+      "needsHumanReview": false,
+      "counterfeitRisk": false
+    },
+    "valuation": {
+      "resaleValue": 653.33,
+      "low": 620,
+      "high": 700,
+      "confidence": 0.75,
+      "compCount": 5,
+      "method": "trimmed-mean"
+    },
+    "recommendation": {
+      "resaleValue": 588,
+      "estNetProceeds": 499.8,
+      "fixedCosts": 40,
+      "maxBid": 254,
+      "targetMarginPct": 0.35,
+      "profitAtCurrentPrice": 384.8,
+      "marginAtCurrentPrice": 0.65,
+      "headroom": 179,
+      "viable": true,
+      "liveDeal": true
+    },
+    "score": 81,
+    "status": "candidate",
+    "createdAt": "2026-07-09T01:35:49.631Z",
+    "updatedAt": "2026-07-09T01:35:49.631Z"
+  },
+  {
+    "id": "64a601acd85deb50",
+    "listing": {
+      "sourceId": "ebay",
+      "sourceListingId": "eb-1004",
+      "url": "https://www.ebay.com/itm/eb-1004",
+      "title": "Louis Vuitton Speedy 30 Monogram - vintage, patina",
+      "description": "Vintage Speedy 30 in monogram canvas. Honey patina, some marks and light interior wear. Authentic, date code readable.",
+      "price": 180,
+      "currency": "USD",
+      "saleFormat": "auction",
+      "endsAt": "2026-07-12T20:00:00Z",
+      "location": "Austin, TX",
+      "shippingCost": 15,
+      "imageUrls": [
+        "https://img.example/eb-1004-1.jpg"
+      ],
+      "fetchedAt": "2026-07-08T09:00:00Z"
+    },
+    "item": {
+      "title": "Louis Vuitton Speedy 30 Monogram - vintage, patina",
+      "brand": "Louis Vuitton",
+      "model": "Speedy",
+      "category": "handbag",
+      "keywords": [
+        "louis",
+        "vuitton",
+        "speedy",
+        "monogram",
+        "vintage",
+        "patina",
+        "canvas",
+        "honey",
+        "some",
+        "marks",
+        "and",
+        "light",
+        "interior",
+        "wear",
+        "authentic",
+        "date",
+        "code",
+        "readable"
+      ],
+      "canonicalKey": "louis-vuitton|handbag|speedy"
+    },
+    "condition": {
+      "grade": "good",
+      "confidence": 0.55,
+      "signals": [
+        "patina",
+        "marks"
+      ],
+      "needsHumanReview": false,
+      "counterfeitRisk": false
+    },
+    "valuation": {
+      "resaleValue": 836.67,
+      "low": 820,
+      "high": 850,
+      "confidence": 0.79,
+      "compCount": 5,
+      "method": "trimmed-mean"
+    },
+    "recommendation": {
+      "resaleValue": 753,
+      "estNetProceeds": 640.05,
+      "fixedCosts": 40,
+      "maxBid": 336.5,
+      "targetMarginPct": 0.35,
+      "profitAtCurrentPrice": 420.05,
+      "marginAtCurrentPrice": 0.56,
+      "headroom": 156.5,
+      "viable": true,
+      "liveDeal": true
+    },
+    "score": 80,
+    "status": "candidate",
+    "createdAt": "2026-07-09T01:35:49.631Z",
+    "updatedAt": "2026-07-09T01:35:49.631Z"
+  },
+  {
+    "id": "808bda0f12c58b60",
+    "listing": {
+      "sourceId": "ebay",
+      "sourceListingId": "eb-1003",
+      "url": "https://www.ebay.com/itm/eb-1003",
+      "title": "PRADA Tessuto Nylon Shoulder Bag Black - good used condition",
+      "description": "Good used condition, some light wear to nylon. Authentic, triangle logo plate intact.",
+      "price": 150,
+      "currency": "USD",
+      "saleFormat": "buy_now",
+      "location": "Chicago, IL",
+      "shippingCost": 12,
+      "imageUrls": [
+        "https://img.example/eb-1003-1.jpg"
+      ],
+      "fetchedAt": "2026-07-08T09:00:00Z"
+    },
+    "item": {
+      "title": "PRADA Tessuto Nylon Shoulder Bag Black - good used condition",
+      "brand": "Prada",
+      "model": "Nylon",
+      "category": "handbag",
+      "keywords": [
+        "prada",
+        "tessuto",
+        "nylon",
+        "shoulder",
+        "bag",
+        "black",
+        "good",
+        "used",
+        "condition",
+        "some",
+        "light",
+        "wear",
+        "authentic",
+        "triangle",
+        "logo",
+        "plate",
+        "intact"
+      ],
+      "canonicalKey": "prada|handbag|nylon"
+    },
+    "condition": {
+      "grade": "good",
+      "confidence": 0.62,
+      "signals": [
+        "light wear",
+        "good used"
+      ],
+      "needsHumanReview": false,
+      "counterfeitRisk": false
+    },
+    "valuation": {
+      "resaleValue": 653.33,
+      "low": 620,
+      "high": 700,
+      "confidence": 0.75,
+      "compCount": 5,
+      "method": "trimmed-mean"
+    },
+    "recommendation": {
+      "resaleValue": 588,
+      "estNetProceeds": 499.8,
+      "fixedCosts": 37,
+      "maxBid": 257,
+      "targetMarginPct": 0.35,
+      "profitAtCurrentPrice": 312.8,
+      "marginAtCurrentPrice": 0.53,
+      "headroom": 107,
+      "viable": true,
+      "liveDeal": true
+    },
+    "score": 76,
+    "status": "candidate",
+    "createdAt": "2026-07-09T01:35:49.631Z",
+    "updatedAt": "2026-07-09T01:35:49.631Z"
+  },
+  {
+    "id": "9188850d8a5c2fc4",
+    "listing": {
+      "sourceId": "estate",
+      "sourceListingId": "es-3002",
+      "url": "https://www.estatesales.net/sale/es-3002",
+      "title": "Louis Vuitton Neverfull MM Monogram Tote",
+      "description": "Louis Vuitton Neverfull MM in monogram. Authenticity unverified - buyer to inspect. Good condition, includes pouch.",
+      "price": 480,
+      "currency": "USD",
+      "saleFormat": "buy_now",
+      "location": "Cleveland, OH",
+      "imageUrls": [
+        "https://img.example/es-3002-1.jpg"
+      ],
+      "fetchedAt": "2026-07-08T09:00:00Z"
+    },
+    "item": {
+      "title": "Louis Vuitton Neverfull MM Monogram Tote",
+      "brand": "Louis Vuitton",
+      "model": "Neverfull",
+      "category": "handbag",
+      "keywords": [
+        "louis",
+        "vuitton",
+        "neverfull",
+        "monogram",
+        "tote",
+        "authenticity",
+        "unverified",
+        "buyer",
+        "inspect",
+        "good",
+        "condition",
+        "includes",
+        "pouch"
+      ],
+      "canonicalKey": "louis-vuitton|handbag|neverfull"
+    },
+    "condition": {
+      "grade": "good",
+      "confidence": 0.47,
+      "signals": [
+        "good condition"
+      ],
+      "needsHumanReview": true,
+      "reviewReason": "authenticity not established by seller; condition signals are weak/ambiguous",
+      "counterfeitRisk": false
+    },
+    "valuation": {
+      "resaleValue": 1400,
+      "low": 1350,
+      "high": 1450,
+      "confidence": 0.78,
+      "compCount": 5,
+      "method": "trimmed-mean"
+    },
+    "recommendation": {
+      "resaleValue": 1260,
+      "estNetProceeds": 1071,
+      "fixedCosts": 40,
+      "maxBid": 590,
+      "targetMarginPct": 0.35,
+      "profitAtCurrentPrice": 551,
+      "marginAtCurrentPrice": 0.44,
+      "headroom": 110,
+      "viable": true,
+      "liveDeal": true
+    },
+    "score": 71,
+    "status": "needs_review",
+    "createdAt": "2026-07-09T01:35:49.631Z",
+    "updatedAt": "2026-07-09T01:35:49.631Z"
+  },
+  {
+    "id": "265e08d6c445f651",
+    "listing": {
+      "sourceId": "auction",
+      "sourceListingId": "au-2001",
+      "url": "https://www.liveauctioneers.com/item/au-2001",
+      "title": "Hermes Kelly 28 Sellier Togo - estate lot",
+      "description": "Hermes Kelly 28 from a private estate. Sold as-is, visible corner wear and light scuffing to base. No box, no papers. Hardware tarnished.",
+      "price": 5200,
+      "currency": "USD",
+      "saleFormat": "auction",
+      "endsAt": "2026-07-13T17:00:00Z",
+      "location": "Philadelphia, PA",
+      "shippingCost": 40,
+      "imageUrls": [
+        "https://img.example/au-2001-1.jpg",
+        "https://img.example/au-2001-2.jpg"
+      ],
+      "fetchedAt": "2026-07-08T09:00:00Z"
+    },
+    "item": {
+      "title": "Hermes Kelly 28 Sellier Togo - estate lot",
+      "brand": "Hermès",
+      "model": "Kelly",
+      "category": "handbag",
+      "keywords": [
+        "hermes",
+        "kelly",
+        "sellier",
+        "togo",
+        "estate",
+        "lot",
+        "from",
+        "private",
+        "sold",
+        "visible",
+        "corner",
+        "wear",
+        "and",
+        "light",
+        "scuffing",
+        "base",
+        "box",
+        "papers",
+        "hardware",
+        "tarnished"
+      ],
+      "canonicalKey": "herm-s|handbag|kelly"
+    },
+    "condition": {
+      "grade": "fair",
+      "confidence": 0.4,
+      "signals": [
+        "as-is",
+        "tarnish",
+        "scuff",
+        "corner wear"
+      ],
+      "needsHumanReview": true,
+      "reviewReason": "authenticity not established by seller; condition graded fair; condition signals are weak/ambiguous; high-value item (~$14000) below excellent",
+      "counterfeitRisk": false
+    },
+    "valuation": {
+      "resaleValue": 14000,
+      "low": 13500,
+      "high": 14500,
+      "confidence": 0.79,
+      "compCount": 5,
+      "method": "trimmed-mean"
+    },
+    "recommendation": {
+      "resaleValue": 10080,
+      "estNetProceeds": 8568,
+      "fixedCosts": 65,
+      "maxBid": 4975,
+      "targetMarginPct": 0.35,
+      "profitAtCurrentPrice": 3303,
+      "marginAtCurrentPrice": 0.33,
+      "headroom": -225,
+      "viable": true,
+      "liveDeal": false
+    },
+    "score": 69,
+    "status": "needs_review",
+    "createdAt": "2026-07-09T01:35:49.631Z",
+    "updatedAt": "2026-07-09T01:35:49.631Z"
+  },
+  {
+    "id": "fc2a80c7bd42df08",
+    "listing": {
+      "sourceId": "marketplace",
+      "sourceListingId": "mk-4001",
+      "url": "https://www.facebook.com/marketplace/item/mk-4001",
+      "title": "Louis Vuitton Neverfull MM - no dust bag",
+      "description": "Selling my Louis Vuitton Neverfull MM. Purchased at the boutique but I no longer have the receipt. No dust bag. Good condition, small ink mark inside.",
+      "price": 650,
+      "currency": "USD",
+      "saleFormat": "buy_now",
+      "location": "Pittsburgh, PA",
+      "imageUrls": [
+        "https://img.example/mk-4001-1.jpg"
+      ],
+      "fetchedAt": "2026-07-08T09:00:00Z"
+    },
+    "item": {
+      "title": "Louis Vuitton Neverfull MM - no dust bag",
+      "brand": "Louis Vuitton",
+      "model": "Neverfull",
+      "category": "handbag",
+      "keywords": [
+        "louis",
+        "vuitton",
+        "neverfull",
+        "dust",
+        "bag",
+        "selling",
+        "purchased",
+        "the",
+        "boutique",
+        "but",
+        "longer",
+        "have",
+        "receipt",
+        "good",
+        "condition",
+        "small",
+        "ink",
+        "mark",
+        "inside"
+      ],
+      "canonicalKey": "louis-vuitton|handbag|neverfull"
+    },
+    "condition": {
+      "grade": "good",
+      "confidence": 0.62,
+      "signals": [
+        "ink",
+        "good condition"
+      ],
+      "needsHumanReview": false,
+      "counterfeitRisk": false
+    },
+    "valuation": {
+      "resaleValue": 1400,
+      "low": 1350,
+      "high": 1450,
+      "confidence": 0.78,
+      "compCount": 5,
+      "method": "trimmed-mean"
+    },
+    "recommendation": {
+      "resaleValue": 1260,
+      "estNetProceeds": 1071,
+      "fixedCosts": 40,
+      "maxBid": 590,
+      "targetMarginPct": 0.35,
+      "profitAtCurrentPrice": 381,
+      "marginAtCurrentPrice": 0.3,
+      "headroom": -60,
+      "viable": true,
+      "liveDeal": false
+    },
+    "score": 62,
+    "status": "watch",
+    "createdAt": "2026-07-09T01:35:49.631Z",
+    "updatedAt": "2026-07-09T01:35:49.631Z"
+  },
+  {
+    "id": "a31795d41bf7450c",
+    "listing": {
+      "sourceId": "ebay",
+      "sourceListingId": "eb-1002",
+      "url": "https://www.ebay.com/itm/eb-1002",
+      "title": "Gucci GG Marmont Small Matelasse Shoulder Bag - Like New",
+      "description": "Like new condition, full set with box and dust bag. Barely carried.",
+      "price": 1550,
+      "currency": "USD",
+      "saleFormat": "buy_now",
+      "location": "Los Angeles, CA",
+      "shippingCost": 15,
+      "imageUrls": [
+        "https://img.example/eb-1002-1.jpg"
+      ],
+      "fetchedAt": "2026-07-08T09:00:00Z"
+    },
+    "item": {
+      "title": "Gucci GG Marmont Small Matelasse Shoulder Bag - Like New",
+      "brand": "Gucci",
+      "model": "Marmont",
+      "category": "handbag",
+      "keywords": [
+        "gucci",
+        "marmont",
+        "small",
+        "matelasse",
+        "shoulder",
+        "bag",
+        "like",
+        "new",
+        "condition",
+        "full",
+        "set",
+        "with",
+        "box",
+        "and",
+        "dust",
+        "barely",
+        "carried"
+      ],
+      "canonicalKey": "gucci|handbag|marmont"
+    },
+    "condition": {
+      "grade": "like_new",
+      "confidence": 0.8,
+      "signals": [
+        "like new",
+        "full set"
+      ],
+      "needsHumanReview": false,
+      "counterfeitRisk": false
+    },
+    "valuation": {
+      "resaleValue": 1550,
+      "low": 1550,
+      "high": 1550,
+      "confidence": 0.17,
+      "compCount": 1,
+      "method": "mean"
+    },
+    "recommendation": {
+      "resaleValue": 1674,
+      "estNetProceeds": 1422.9,
+      "fixedCosts": 40,
+      "maxBid": 797,
+      "targetMarginPct": 0.35,
+      "profitAtCurrentPrice": -167.1,
+      "marginAtCurrentPrice": -0.1,
+      "headroom": -753,
+      "viable": true,
+      "liveDeal": false
+    },
+    "score": 13,
+    "status": "watch",
+    "createdAt": "2026-07-09T01:35:49.631Z",
+    "updatedAt": "2026-07-09T01:35:49.631Z"
+  },
+  {
+    "id": "1ebfc6eac19ecdf5",
+    "listing": {
+      "sourceId": "marketplace",
+      "sourceListingId": "mk-4002",
+      "url": "https://www.facebook.com/marketplace/item/mk-4002",
+      "title": "Chanel Classic Flap AAA Mirror Quality",
+      "description": "Chanel Classic Flap, AAA mirror quality, indistinguishable from authentic. Same leather, same hardware. Ships fast.",
+      "price": 1200,
+      "currency": "USD",
+      "saleFormat": "buy_now",
+      "location": "Newark, NJ",
+      "imageUrls": [
+        "https://img.example/mk-4002-1.jpg"
+      ],
+      "fetchedAt": "2026-07-08T09:00:00Z"
+    },
+    "item": {
+      "title": "Chanel Classic Flap AAA Mirror Quality",
+      "brand": "Chanel",
+      "model": "Classic Flap",
+      "category": "handbag",
+      "keywords": [
+        "chanel",
+        "classic",
+        "flap",
+        "aaa",
+        "mirror",
+        "quality",
+        "indistinguishable",
+        "from",
+        "authentic",
+        "same",
+        "leather",
+        "hardware",
+        "ships",
+        "fast"
+      ],
+      "canonicalKey": "chanel|handbag|classic-flap"
+    },
+    "condition": {
+      "grade": "unknown",
+      "confidence": 0.1,
+      "signals": [
+        "counterfeit tell: \"aaa\"",
+        "counterfeit tell: \"mirror quality\""
+      ],
+      "needsHumanReview": true,
+      "reviewReason": "Possible counterfeit — authenticate before any offer",
+      "counterfeitRisk": true
+    },
+    "valuation": {
+      "resaleValue": 7125,
+      "low": 6950,
+      "high": 7275,
+      "confidence": 0.97,
+      "compCount": 6,
+      "method": "trimmed-mean"
+    },
+    "recommendation": {
+      "resaleValue": 6056.25,
+      "estNetProceeds": 5147.81,
+      "fixedCosts": 40,
+      "maxBid": 2988.12,
+      "targetMarginPct": 0.35,
+      "profitAtCurrentPrice": 3907.81,
+      "marginAtCurrentPrice": 0.65,
+      "headroom": 1788.12,
+      "viable": true,
+      "liveDeal": true
+    },
+    "score": 12,
+    "status": "needs_review",
+    "createdAt": "2026-07-09T01:35:49.631Z",
+    "updatedAt": "2026-07-09T01:35:49.631Z"
+  },
+  {
+    "id": "26bbae3521eb6bb8",
+    "listing": {
+      "sourceId": "marketplace",
+      "sourceListingId": "mk-4003",
+      "url": "https://www.craigslist.org/itm/mk-4003",
+      "title": "Hermes Birkin bag replica great quality",
+      "description": "Hermes Birkin style bag, replica, great quality, looks just like the real thing. Firm on price.",
+      "price": 800,
+      "currency": "USD",
+      "saleFormat": "buy_now",
+      "location": "Queens, NY",
+      "imageUrls": [
+        "https://img.example/mk-4003-1.jpg"
+      ],
+      "fetchedAt": "2026-07-08T09:00:00Z"
+    },
+    "item": {
+      "title": "Hermes Birkin bag replica great quality",
+      "brand": "Hermès",
+      "model": "Birkin",
+      "category": "handbag",
+      "keywords": [
+        "hermes",
+        "birkin",
+        "bag",
+        "replica",
+        "great",
+        "quality",
+        "style",
+        "looks",
+        "just",
+        "like",
+        "the",
+        "real",
+        "thing",
+        "firm",
+        "price"
+      ],
+      "canonicalKey": "herm-s|handbag|birkin"
+    },
+    "condition": {
+      "grade": "unknown",
+      "confidence": 0.1,
+      "signals": [
+        "counterfeit tell: \"replica\""
+      ],
+      "needsHumanReview": true,
+      "reviewReason": "Possible counterfeit — authenticate before any offer",
+      "counterfeitRisk": true
+    },
+    "valuation": {
+      "resaleValue": 18125,
+      "low": 17750,
+      "high": 18625,
+      "confidence": 0.64,
+      "compCount": 4,
+      "method": "mean"
+    },
+    "recommendation": {
+      "resaleValue": 15406.25,
+      "estNetProceeds": 13095.31,
+      "fixedCosts": 40,
+      "maxBid": 7663.12,
+      "targetMarginPct": 0.35,
+      "profitAtCurrentPrice": 12255.31,
+      "marginAtCurrentPrice": 0.8,
+      "headroom": 6863.12,
+      "viable": true,
+      "liveDeal": true
+    },
+    "score": 12,
+    "status": "needs_review",
+    "createdAt": "2026-07-09T01:35:49.631Z",
+    "updatedAt": "2026-07-09T01:35:49.631Z"
+  }
+]
